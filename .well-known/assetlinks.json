@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.anonimosevex.twa",
+        "sha256_cert_fingerprints": ["DD:FE:73:C3:3A:D3:08:AB:B4:DB:35:09:1A:EA:80:23:D2:42:D6:B9:14:3A:25:DC:5E:B0:3F:A8:5A:5B:ED:15"]
+      }
+    }]
